@@ -1,0 +1,8 @@
+*Nuestra Horarios de atencion son los siguientes*
+*Lunes* -- *de 9:00AM a 19:00hrs*
+*Martes* -- *de 9:00AM a 19:00hrs*
+*Miercoles* -- *de 9:00AM a 19:00hrs*
+*Jueves* -- *de 9:00AM a 19:00hrs*
+*Viernes* -- *de 9:00AM a 19:00hrs*
+*Sabado* -- *de 9:00AM a 15:00hrs*
+*Domingo* -- *No abrimos*

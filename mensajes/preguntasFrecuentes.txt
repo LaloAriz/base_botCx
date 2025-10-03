@@ -1,0 +1,57 @@
+horario
+orario
+HORARIO
+ORARIO
+PRECIOS
+precios 
+LISTA DE PRECIOS
+lista de precios
+cuenta
+Cuenta
+Numero de cuenta
+NUMERO DE CUENTA
+Cual es su correo
+CUAL ES SU CORREO
+Correo
+CORREO
+ARCHIVOS
+archivos
+mandar archivos
+MANDAR ARCHIVOS
+iva
+IVA
+los precios incluyen IVA
+LOS PRECIOS INCLUYEN IVA
+horarios
+HORARIOS
+HORARIOS DE SERVICIO
+horarios de servicio
+facturas
+FACTURAS
+factura
+FACTURA 
+fACTURA
+Direccion
+DIRECCION
+UBICACION
+HUBICACION
+ubucacion
+hubucacion
+ubicación
+UBICACIÓN 
+numero
+transferencia 
+Transferencia
+TRANSFERENCIA 
+depósito
+DEPÓSITO
+Depósito 
+dEPÓSITO 
+deposito
+Deposito
+DEPOSITO
+dEPOSITO
+Domingo
+DOMINGO 
+domingo 
+dOMINGO 

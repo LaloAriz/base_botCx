@@ -1,0 +1,5 @@
+dato bancario
+datos bancarios
+numero de cuenta
+pago por tranferencia
+transferir

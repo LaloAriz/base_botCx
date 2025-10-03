@@ -1,0 +1,69 @@
+[
+  {
+    "ref": "aa044694-d04f-479c-9661-05dcc33cb84f",
+    "keyword": "269b7c66762c6cc926b02de6a21298d5",
+    "answer": "Hol",
+    "options": {},
+    "from": "5212201402622",
+    "refSerialize": "71c767d51ba4f54040553045192f5fe2"
+  },
+  {
+    "ref": "ans_5c72bd16-ec93-41d3-ab07-9cf105c18b8d",
+    "keyword": "key_12e3fa13-063b-44b7-88ee-6e22795ced90",
+    "answer": "__call_action__",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": false,
+      "child": null,
+      "delay": 0,
+      "idle": null,
+      "ref": null,
+      "nested": [],
+      "keyword": {},
+      "callback": true
+    },
+    "refSerialize": "2ac3fb6bbc7228c7232ea958f5ef2b7e",
+    "from": "5212201402622"
+  },
+  {
+    "ref": "aeb64fac-9306-4842-a651-1ee1d81a86ba",
+    "keyword": "2ac3fb6bbc7228c7232ea958f5ef2b7e",
+    "answer": "Hola",
+    "options": {},
+    "from": "5212201402622",
+    "refSerialize": "c22e4066d61d81721def9b25d8a397e8"
+  },
+  {
+    "ref": "ans_5c72bd16-ec93-41d3-ab07-9cf105c18b8d",
+    "keyword": "key_12e3fa13-063b-44b7-88ee-6e22795ced90",
+    "answer": "__call_action__",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": false,
+      "child": null,
+      "delay": 0,
+      "idle": null,
+      "ref": null,
+      "nested": [],
+      "keyword": {},
+      "callback": true
+    },
+    "refSerialize": "2ac3fb6bbc7228c7232ea958f5ef2b7e",
+    "from": "5212201402622"
+  },
+  {
+    "ref": "0dba2ebe-8687-4d81-8ea0-43a18a96034c",
+    "keyword": null,
+    "answer": "¡Hola! Bienvenido a *ColorXpress* 👋\r\n\r\nescribe una de nuestras opciones:\r\n\r\n🕧 Horarios  \r\n💴 Precios \r\n🗺️ Ubicación  \r\n💳 datos bancarios \r\n✅ ¿como mando mi lona?\r\n💬 correos\r\n📅 Calendario de bolsillo\r\n🎨 roll up\r\n☕ sublimacion de tazas\r\n✂️ corte en rigido\r\n🚩 Flag Banner\r\n🖱️ mouse pad para sublimacion\r\n👕 playeras para sublimacion\r\n🪪 credenciales PVC\r\n👀 ¿como enviar DTF?\r\n📌  barniz a registro\r\n🧾 facturacion\r\n",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": false,
+      "delay": 0
+    },
+    "from": "5212201402622",
+    "refSerialize": "1b374650c1770d710ddaf476037e7aba"
+  }
+]
